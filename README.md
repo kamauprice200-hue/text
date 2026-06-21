@@ -1,2 +1,1 @@
-# text
-just learning 
+print("Jiji")
